@@ -1,0 +1,40 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Data files (uncomment if you don't want to track data)
+# *.csv
+# *.txt
+# *.xlsx
+
+# Model files
+*.pkl
+*.joblib
+*.h5
+*.pth
+
+# Logs
+*.log
